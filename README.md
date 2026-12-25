@@ -2,7 +2,7 @@
 
 💻 Full-Stack Developer | Java | React.js & Node.js
 
-I'm a B.Tech Information Technology passionate about technology, problem-solving, and building practical web applications.
+I'm a B.Tech Information Technology student passionate about software development, building practical web applications, and turning ideas into meaningful solutions. Always learning, exploring new technologies, and growing through code.
 
 - 🔭 Currently working on Full-Stack Web Development
 - 🌱 Learning and improving my Java and Full-Stack Development skills
